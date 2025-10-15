@@ -1,0 +1,14 @@
+bot/
+├── main.py
+├── config.py
+├── database.py
+├── utils/
+│   └── subscription_logic.py 
+├── cogs/
+│   ├── admin.py
+│   ├── economy.py
+│   ├── user.py
+│   ├── setup.py
+│   └── autopost_manager.py 
+└── data/
+    └── bot.db
